@@ -8,7 +8,9 @@ What This Datapack Does
 Requirements
 
 • Minecraft (Java Edition)
+
 • Cobblemon
+
 • Cobbreeding
 
 How to Install
