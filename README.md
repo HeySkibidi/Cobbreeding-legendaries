@@ -2,6 +2,7 @@
 What This Datapack Does
 
 • Unlocks Legendary Breeding: Adds valid egg groups to Legendary Pokémon so they are no longer restricted from breeding.
+
 • Adds Genders: Assigns male and female gender ratios to previously genderless Legendaries, allowing them to pair up normally without relying strictly on Ditto.
 
 Requirements
